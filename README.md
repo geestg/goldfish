@@ -18,3 +18,16 @@ This aquaculture capstone covers fish detection, size estimation, monitoring, an
 - [eFeeder Web](https://github.com/geestg/IoT-based-Automatic-Feeder-eFeeder-) — web application for an IoT-based automatic feeder.
 - [PA EFeeder](https://github.com/geestg/PA_Efeeder) — related eFeeder project.
 - [Automatic Fish Feeding with IoT and Computer Vision](https://github.com/geestg/Sistem-Pemberian-Pakan-Ikan-Otomatis-Menggunakan-Sistem-IoT-dan-Computer-Vision) — related automatic feeding project.
+
+
+## Dataset and scripts
+
+| Path | Purpose |
+| --- | --- |
+| [`dataset/`](dataset/) | Dataset files used by this project |
+| [`videos/`](videos/) | Video assets |
+| [`frame.py`](frame.py) | Extracts video frames with OpenCV |
+| [`rename.py`](rename.py) | Renames images in place |
+| [`test_pose.py`](test_pose.py) | Runs pose inference with an Ultralytics model |
+
+The scripts use local Windows paths. Set the input, output, and weight paths as applicable before running them. Use a copy of your images when running `rename.py`.
